@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, image, audio, document]
+l1: operations_qa
+l2: design_review_evidence_reconciliation
+task_type: multimodal_reconciliation
+required_apis: [sentry, amplitude, gmail, google-drive]
+distractor_apis: [mixpanel, datadog, dropbox, jira, outlook]

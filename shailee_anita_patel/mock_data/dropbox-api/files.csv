@@ -1,0 +1,13 @@
+id,name,path_lower,path_display,is_folder,size,client_modified,rev
+id:dbx0000000000000000000001,Documents,/documents,/Documents,true,0,2025-05-02T09:14:00Z,
+id:dbx0000000000000000000002,old-portfolio-2019.pdf,/documents/old-portfolio-2019.pdf,/Documents/old-portfolio-2019.pdf,false,2400000,2019-11-01T12:00:00Z,0a1b2c
+id:dbx0000000000000000000003,Photos,/photos,/Photos,true,0,2024-01-01T00:00:00Z,
+id:dbx0000000000000000000004,iceland-2023,/photos/iceland-2023,/Photos/iceland-2023,true,0,2023-08-10T00:00:00Z,
+id:dbx0000000000000000000005,centerline-archive.zip,/documents/centerline-archive.zip,/Documents/centerline-archive.zip,false,51000000,2021-10-30T18:00:00Z,9f8e7d
+id:dbx0000000000000000000006,taxes-2024.pdf,/documents/taxes-2024.pdf,/Documents/taxes-2024.pdf,false,180000,2025-03-30T10:00:00Z,3c4d5e
+id:dbx0000000000000000000007,recipes.txt,/documents/recipes.txt,/Documents/recipes.txt,false,12000,2024-12-01T20:00:00Z,6f7a8b
+id:dbx0000000000000000000008,resume-2022.docx,/documents/resume-2022.docx,/Documents/resume-2022.docx,false,45000,2022-06-15T09:00:00Z,2b3c4d
+id:dbx0000000000000000000009,moving-checklist.pdf,/documents/moving-checklist.pdf,/Documents/moving-checklist.pdf,false,90000,2023-02-20T11:00:00Z,5e6f7a
+id:dbx0000000000000000000010,herb-garden.jpg,/photos/herb-garden.jpg,/Photos/herb-garden.jpg,false,1300000,2026-06-01T08:00:00Z,7a8b9c
+id:dbx0000000000000000000011,running-medals.jpg,/photos/running-medals.jpg,/Photos/running-medals.jpg,false,900000,2025-09-15T08:00:00Z,8b9c0d
+id:dbx0000000000000000000012,namaste-playlist.txt,/documents/namaste-playlist.txt,/Documents/namaste-playlist.txt,false,3000,2024-04-01T08:00:00Z,1a2b3c

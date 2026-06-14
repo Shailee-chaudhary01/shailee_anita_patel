@@ -1,0 +1,7 @@
+distinct_id,name,email,country,plan,total_events,last_seen
+user-aria,Aria Mensah,aria.mensah@example.com,US,paid,42,2026-09-28T18:02:00Z
+user-bode,Bode Larsen,bode.larsen@example.com,CA,free,11,2026-09-22T10:00:00Z
+user-cleo,Cleo Ferreira,cleo.ferreira@example.com,GB,paid,63,2026-09-29T09:30:00Z
+user-dane,Dane Okafor,dane.okafor@example.com,US,free,7,2026-09-15T12:00:00Z
+user-erin,Erin Walsh,erin.walsh@example.com,US,paid,29,2026-09-27T16:45:00Z
+user-finn,Finn Castillo,finn.castillo@example.com,CA,free,4,2026-09-10T08:00:00Z

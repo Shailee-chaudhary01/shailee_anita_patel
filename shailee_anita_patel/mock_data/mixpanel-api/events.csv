@@ -1,0 +1,15 @@
+event_id,event,distinct_id,time,country,plan,platform,utm_source
+evt-0001,Signup,user-aria,2026-09-10T00:10:00Z,US,free,web,google
+evt-0002,App Open,user-bode,2026-09-11T01:11:00Z,CA,paid,ios,direct
+evt-0003,Product Viewed,user-cleo,2026-09-12T02:12:00Z,GB,free,android,newsletter
+evt-0004,Add to Cart,user-dane,2026-09-13T03:13:00Z,US,paid,web,google
+evt-0005,Checkout,user-erin,2026-09-14T04:14:00Z,CA,free,ios,direct
+evt-0006,Share,user-finn,2026-09-15T05:15:00Z,GB,paid,android,newsletter
+evt-0007,Search,user-aria,2026-09-16T06:10:00Z,US,free,web,google
+evt-0008,Signup,user-bode,2026-09-17T07:11:00Z,CA,paid,ios,direct
+evt-0009,App Open,user-cleo,2026-09-18T08:12:00Z,GB,free,android,newsletter
+evt-0010,Product Viewed,user-dane,2026-09-19T00:13:00Z,US,paid,web,google
+evt-0011,Add to Cart,user-erin,2026-09-20T01:14:00Z,CA,free,ios,direct
+evt-0012,Checkout,user-finn,2026-09-21T02:15:00Z,GB,paid,android,newsletter
+evt-0013,Share,user-aria,2026-09-22T03:10:00Z,US,free,web,google
+evt-0014,Search,user-bode,2026-09-23T04:11:00Z,CA,paid,ios,direct

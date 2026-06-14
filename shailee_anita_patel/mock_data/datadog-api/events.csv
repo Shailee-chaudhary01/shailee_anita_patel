@@ -1,0 +1,9 @@
+id,title,text,alert_type,priority,host,tags,date_happened
+500001,Deployment checkout 4.1.0,Deployed checkout 4.1.0 to production.,info,normal,web-01,service:checkout;event:deploy,1759300000
+500002,Monitor triggered: Error rate above threshold,Search errors elevated.,error,normal,web-02,service:search,1759310000
+500003,Deployment search 2.7.3,Deployed search 2.7.3.,info,normal,web-02,service:search;event:deploy,1759320000
+500004,Host restarted worker-01,worker-01 restarted by autoscaler.,warning,low,worker-01,host:worker-01,1759330000
+500005,Backup completed db-01,Nightly backup completed.,success,low,db-01,host:db-01;event:backup,1759340000
+500006,Deployment edge 1.9.2,Deployed edge 1.9.2.,info,normal,edge-01,service:edge;event:deploy,1759350000
+500007,Cache flush cache-01,Manual cache flush.,info,low,cache-01,service:cache,1759360000
+500008,Scaling event web tier,Scaled web tier to 6 hosts.,info,normal,web-03,service:edge;event:scale,1759370000

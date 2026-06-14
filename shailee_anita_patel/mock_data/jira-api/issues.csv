@@ -1,0 +1,11 @@
+id,key,project_key,issue_type,summary,description,status,priority,assignee,reporter,sprint_id,story_points,created,updated
+20001,DES-201,DES,Story,Empty-state copy for messages tab,Refine empty-state microcopy.,In Progress,Medium,user-raj,user-anita,88,3,2026-09-10T10:00:00Z,2026-09-29T14:00:00Z
+20002,DES-202,DES,Task,Token audit for spacing scale,Audit spacing tokens across components.,To Do,Low,user-tanya,user-anita,88,2,2026-09-12T10:00:00Z,2026-09-25T11:00:00Z
+20003,DES-203,DES,Bug,Icon button hover state inconsistent,Hover states differ across browsers.,In Review,Medium,user-raj,user-tanya,88,2,2026-09-15T10:00:00Z,2026-09-28T16:00:00Z
+20004,DES-204,DES,Story,Annotate handoff specs for onboarding,Add redlines to onboarding screens.,To Do,Medium,user-anita,user-lila,89,5,2026-09-18T10:00:00Z,2026-09-30T09:20:00Z
+20005,DES-205,DES,Task,Update component docs site,Refresh usage docs.,Done,Low,user-tanya,user-anita,87,1,2026-08-20T10:00:00Z,2026-09-05T10:00:00Z
+20006,DES-206,DES,Bug,Form label alignment off in compact mode,Labels misalign at small breakpoints.,To Do,Low,user-raj,user-tanya,89,2,2026-09-22T10:00:00Z,2026-09-27T10:00:00Z
+20007,OPS-310,OPS,Task,Quarterly access review,Review tool access for the design team.,In Progress,Medium,user-lila,user-lila,89,3,2026-09-20T10:00:00Z,2026-09-29T10:00:00Z
+20008,OPS-311,OPS,Task,Archive Q2 research files,Move Q2 artifacts to cold storage.,Done,Low,user-cass,user-anita,87,1,2026-07-01T10:00:00Z,2026-07-10T10:00:00Z
+20009,DES-207,DES,Story,Dark mode pass for settings,Apply dark theme tokens to settings.,To Do,Low,user-raj,user-anita,90,5,2026-09-24T10:00:00Z,2026-09-26T10:00:00Z
+20010,DES-208,DES,Task,Prep slides for stakeholder sync,Draft deck outline.,To Do,Medium,user-anita,user-lila,90,2,2026-09-29T10:00:00Z,2026-09-30T10:00:00Z

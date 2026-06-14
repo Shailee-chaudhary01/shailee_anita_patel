@@ -1,0 +1,7 @@
+funnel_id,name,step_order,step_event,count
+7461001,Storefront Purchase Funnel,1,App Open,1200
+7461001,Storefront Purchase Funnel,2,Product Viewed,820
+7461001,Storefront Purchase Funnel,3,Add to Cart,440
+7461001,Storefront Purchase Funnel,4,Checkout,300
+7461002,Activation Funnel,1,Signup,900
+7461002,Activation Funnel,2,Product Viewed,560

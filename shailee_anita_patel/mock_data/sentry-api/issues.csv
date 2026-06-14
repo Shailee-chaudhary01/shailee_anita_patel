@@ -1,0 +1,23 @@
+id,short_id,org_slug,project_slug,title,culprit,level,status,count,user_count,first_seen,last_seen
+50001,PORTAL-114,meridian-ux,patient-portal,Appointment scheduler calendar resets to current week on date selection,scheduler/Calendar.onDayPick,error,unresolved,1842,1107,2026-09-03T08:12:00.000Z,2026-10-01T19:40:00.000Z
+50002,PORTAL-117,meridian-ux,patient-portal,Insurance member-ID field rejects valid alphanumeric IDs,intake/InsuranceForm.validate,error,unresolved,690,512,2026-09-10T11:02:00.000Z,2026-10-01T19:40:00.000Z
+50003,PORTAL-098,meridian-ux,patient-portal,Appointment scheduler timezone label shows wrong abbreviation,scheduler/Calendar.tzLabel,warning,unresolved,47,39,2026-08-22T09:00:00.000Z,2026-09-29T14:10:00.000Z
+50004,PORTAL-120,meridian-ux,patient-portal,Billing statement PDF export truncated past page two,billing/StatementExport.render,error,unresolved,151,96,2026-09-18T13:44:00.000Z,2026-10-01T19:40:00.000Z
+50005,PORTAL-122,meridian-ux,patient-portal,Profile photo upload spinner hangs on large files,profile/PhotoUpload.onSubmit,error,unresolved,213,158,2026-09-21T07:33:00.000Z,2026-10-01T19:40:00.000Z
+50006,PORTAL-130,meridian-ux,patient-portal,Messages tab pagination skips the oldest thread,messages/ThreadList.page,warning,unresolved,88,71,2026-09-25T10:00:00.000Z,2026-10-01T19:40:00.000Z
+50010,FIN-12,meridian-ux,fintech-onboarding,KYC step loses uploaded document on back navigation,kyc/Uploader.onBack,error,unresolved,930,640,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50011,FIN-15,meridian-ux,fintech-onboarding,Plaid link token expires before consent screen,link/PlaidConsent.init,error,unresolved,402,300,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50012,FIN-19,meridian-ux,fintech-onboarding,Currency formatter rounds cents in summary,format/Money.round,warning,unresolved,119,90,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50013,DS-4,meridian-ux,meridian-design-system,Tooltip arrow misaligned in RTL locales,tokens/Tooltip.rtl,warning,unresolved,61,45,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50014,DS-7,meridian-ux,meridian-design-system,Button focus ring clipped in Safari,a11y/Focus.ring,warning,unresolved,54,40,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50015,DS-9,meridian-ux,meridian-design-system,Date picker keyboard nav traps focus,a11y/DatePicker.kbd,error,unresolved,230,165,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50016,MKT-3,meridian-ux,marketing-site,Hero video autoplay fails on iOS low-power,media/HeroVideo.play,warning,unresolved,77,60,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50017,MKT-5,meridian-ux,marketing-site,Contact form double-submits on slow network,forms/Contact.submit,error,unresolved,143,110,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50018,ROI-2,meridian-ux,research-ops-internal,CSV export drops trailing column on large sets,export/Csv.write,error,unresolved,58,12,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50019,FIN-22,meridian-ux,fintech-onboarding,Session ping floods logs after idle,session/Ping.idle,warning,unresolved,410,210,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50020,DS-12,meridian-ux,meridian-design-system,Modal scroll lock leaks on unmount,overlay/Modal.unmount,error,unresolved,176,120,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50021,MKT-8,meridian-ux,marketing-site,Cookie banner reappears after accept,consent/Banner.accept,warning,unresolved,132,101,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50022,FIN-25,meridian-ux,fintech-onboarding,Step indicator desyncs after validation error,wizard/Steps.sync,warning,unresolved,96,70,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50023,DS-15,meridian-ux,meridian-design-system,Toast stacking overlaps at 5 plus,overlay/Toast.stack,warning,unresolved,43,33,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50024,ROI-5,meridian-ux,research-ops-internal,Transcript job retries without backoff,jobs/Transcript.retry,error,unresolved,67,9,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z
+50025,MKT-11,meridian-ux,marketing-site,Newsletter signup accepts blank email,forms/Newsletter.validate,error,unresolved,184,150,2026-09-10T08:00:00.000Z,2026-10-01T19:40:00.000Z

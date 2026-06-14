@@ -1,0 +1,6 @@
+id,slug,name,org_slug,platform,status,date_created
+6001,patient-portal,Northwind Patient Portal,meridian-ux,javascript-react,active,2026-01-12T10:00:00.000Z
+6002,fintech-onboarding,Fintech Onboarding,meridian-ux,javascript-react,active,2026-02-03T10:00:00.000Z
+6003,meridian-design-system,Meridian Design System,meridian-ux,javascript,active,2025-11-20T10:00:00.000Z
+6004,marketing-site,Meridian Marketing Site,meridian-ux,javascript,active,2025-10-02T10:00:00.000Z
+6005,research-ops-internal,Research Ops Internal,meridian-ux,python,active,2026-04-01T10:00:00.000Z

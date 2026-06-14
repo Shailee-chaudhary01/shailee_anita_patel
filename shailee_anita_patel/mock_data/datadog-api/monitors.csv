@@ -1,0 +1,9 @@
+id,name,type,query,message,overall_state,priority,tags,created,modified
+1001,High API p95 latency,metric alert,avg(last_5m):avg:trace.http.request.duration{service:checkout} > 0.6,Checkout API latency high,OK,1,service:checkout;team:platform,2025-11-01T10:00:00+00:00,2026-09-26T09:00:00+00:00
+1002,Error rate above threshold,metric alert,sum(last_5m):sum:errors{service:search} > 50,Search errors elevated,Alert,2,service:search;team:platform,2025-12-01T10:00:00+00:00,2026-09-30T09:00:00+00:00
+1003,Disk space low,metric alert,avg(last_10m):avg:system.disk.free{host:db-01} < 10,DB disk low,OK,3,host:db-01,2025-10-15T10:00:00+00:00,2026-09-20T09:00:00+00:00
+1004,Queue depth growing,metric alert,avg(last_5m):avg:billing.queue.depth{*} > 500,Queue backlog,OK,2,service:jobs,2026-01-05T10:00:00+00:00,2026-09-18T09:00:00+00:00
+1005,CPU saturation worker,metric alert,avg(last_5m):avg:system.cpu.user{host:worker-01} > 90,Worker CPU high,OK,3,host:worker-01,2026-02-10T10:00:00+00:00,2026-09-12T09:00:00+00:00
+1006,5xx spike edge,metric alert,sum(last_5m):sum:nginx.5xx{*} > 30,Edge 5xx spike,OK,2,service:edge,2026-03-01T10:00:00+00:00,2026-09-15T09:00:00+00:00
+1007,Cache hit ratio low,metric alert,avg(last_15m):avg:cache.hit_ratio{*} < 0.8,Cache ratio low,OK,3,service:cache,2026-04-01T10:00:00+00:00,2026-09-10T09:00:00+00:00
+1008,Cert expiry soon,service check,ssl.cert.expiry{*} < 14,Cert expiring,OK,3,team:platform,2026-05-01T10:00:00+00:00,2026-09-05T09:00:00+00:00

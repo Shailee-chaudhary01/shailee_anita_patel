@@ -1,0 +1,9 @@
+id,subject,from_name,from_address,to_name,to_address,body_preview,content_type,is_read,importance,received_date
+AAMkAGmsg0000001,Webinar: Accessible Forms,UX Events,events@uxweekly.com,Anita,anita@oldwork.example,Join our webinar on accessible form design next week.,html,false,normal,2026-09-24T08:30:00Z
+AAMkAGmsg0000002,Your trial is ending,ProtoTool,billing@prototool.io,Anita,anita@oldwork.example,Your ProtoTool trial ends in 3 days.,html,true,normal,2026-09-20T10:00:00Z
+AAMkAGmsg0000003,Conference early bird,DesignConf,hello@designconf.org,Anita,anita@oldwork.example,Early bird tickets now open.,html,true,low,2026-09-18T09:00:00Z
+AAMkAGmsg0000004,Newsletter: Type & Motion,Type Foundry,news@typefoundry.co,Anita,anita@oldwork.example,This month in type and motion.,html,true,normal,2026-09-15T07:00:00Z
+AAMkAGmsg0000005,Survey invitation,ResearchPanel,panel@researchpanel.com,Anita,anita@oldwork.example,Share your feedback in a 5-minute survey.,html,false,low,2026-09-12T11:00:00Z
+AAMkAGmsg0000006,Receipt: annual membership,AIGA,receipts@aiga.org,Anita,anita@oldwork.example,Thanks for renewing your membership.,html,true,normal,2026-09-08T14:00:00Z
+AAMkAGmsg0000007,Course recommendation,LearnUX,hello@learnux.com,Anita,anita@oldwork.example,Recommended: Advanced prototyping.,html,true,low,2026-09-05T16:00:00Z
+AAMkAGmsg0000008,Meetup reminder,Indy UX,noreply@indyux.org,Anita,anita@oldwork.example,Reminder for tonight's meetup.,html,true,normal,2026-09-02T09:00:00Z

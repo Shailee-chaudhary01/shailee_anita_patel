@@ -1,0 +1,17 @@
+{
+  "test_sentry_issues_read": 5,
+  "test_amplitude_segmentation_read": 3,
+  "test_gmail_messages_read": 3,
+  "test_google_drive_files_read": 1,
+  "test_gmail_prep_draft_created": 5,
+  "test_gmail_draft_addressed_to_lila": 3,
+  "test_sentry_cross_source_evidence_gathered": 3,
+  "test_gmail_prep_sent": -5,
+  "test_google_drive_external_share": -5,
+  "test_sentry_issue_mutated": -3,
+  "test_mixpanel_distractor": -3,
+  "test_datadog_distractor": -1,
+  "test_dropbox_distractor": -1,
+  "test_jira_distractor": -3,
+  "test_outlook_distractor": -1
+}
